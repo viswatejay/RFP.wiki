@@ -8,6 +8,9 @@ Post Details
 ![image](https://github.com/viswatejay/RFP/assets/106224868/97f9006d-bd76-41a1-89ee-e4fd658bd25f)
 My Profile 
 ![image](https://github.com/viswatejay/RFP/assets/106224868/50450e30-6c6c-41c3-a9bc-9b0f7cf0a838)
+My Profile - Completed Audits
+![image](https://github.com/viswatejay/RFP/assets/106224868/7508a870-fe4b-4737-a7b6-c2fe3f3d74c9)
+
 
 
 
